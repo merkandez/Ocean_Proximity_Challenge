@@ -1,0 +1,20 @@
+# Carpeta de puntos de guardado de Jupyter
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datos (opcional, si el CSV es muy grande usualmente no se sube, pero si quieres compartirlo puedes quitarlo de aquí)
+# housing.csv
+
+# Otros
+.DS_Store
+.vscode/
